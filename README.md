@@ -21,13 +21,13 @@
 <!-- Languages and Technologies -->
 <h3>Languages and Technologies:</h3>
 <a href="#">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=C%2B%2B&logo=c%2B%2B&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=C%2B%2B&logo=c%2B%2B&logoColor=00599C" alt="C" />
 </a>
 <a href="#">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=C%23&logo=csharp&logoColor=239120" alt="C#" />
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=C%23&logo=csharp&logoColor=239120" alt="C++" />
 </a>
 <a href="#">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=C&logo=c&logoColor=00599C" alt="C" />
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=C&logo=c&logoColor=00599C" alt="java" />
 </a>
 
 <!-- Front-end -->
