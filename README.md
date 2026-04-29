@@ -1,11 +1,11 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=680&size=25&duration=3500&pause=500&color=00CED1&vCenter=true&width=600&height=45&lines=Hey+there!+This+is+Fariya Ahmed Punom;Digital marketing & Seo Enthusiast;UI &Ux design Enthusiast;Tech+Enthusiast;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=680&size=25&duration=3500&pause=500&color=00CED1&vCenter=true&width=600&height=45&lines=Hey+there!+This+is+Fariya+ Ahmed+Punom;Digital+marketing+seo+Enthusiast;Problem+Solver;Tech+Enthusiast;" alt="Typing SVG" />
 </h1>
 
 <!-- Personal Information -->
 <ul>
   <li>👨‍💻 Check out my projects at <a href="https://github.com/FariyaAhmedosd?tab=repositories">Projects</a></li>
-  <li>📫 Contact me at: <strong>fariyaahmed874@gmail.com</strong></li>
+    <li>📫 Contact me at: <strong>fariyaahmed874@gmail.com</strong></li>
 </ul>
 
 <h3>Connect with me:</h3>
