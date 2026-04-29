@@ -10,30 +10,14 @@
 </ul>
 
 <h3>Connect with me:</h3>
-<a href="https://linkedin.com/in/emranhossen">
+<a href="https://www.linkedin.com/in/fariya-ahmed-punom-a271013aa/">
   <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn Badge" />
 </a>
-<a href="https://discord.com/users/986276406466060349">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord Badge" />
-</a>
-<a href="https://facebook.com/emranhossen3075">
+<a href="https://www.facebook.com/profile.php?id=61553951617204">
   <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook Badge" />
 </a>
 
-<!--  Problem Solving  -->
-<h3>Problem Solving:</h3>
-<a href="https://leetcode.com/emranhossen">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=LeetCode&logo=leetcode" alt="LeetCode URL" />
-</a>
-<a href="https://codeforces.com/profile/emran_">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=Codeforces&logo=codeforces&logoColor=%23FF0000" alt="Codeforces URL" />
-</a>
-<a href="https://www.codechef.com/users/emranhossen">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=CodeChef&logo=codechef" alt="CodeChef URL" />
-</a>
-<a href="https://atcoder.jp/users/emranhossen">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=AtCoder&logo=atcoder" alt="AtCoder URL" />
-</a>
+
 
 <!-- Languages and Technologies -->
 <h3>Languages and Technologies:</h3>
