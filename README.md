@@ -46,10 +46,19 @@
 <!-- Back-end -->
 <h3>Back-end:</h3>
 <a href="#">
-  <img src="https://img.shields.io/badge/social--badge?style=social&label=ASP.NET&logo=dotnet&logoColor=009CDE" alt="ASP.NET" />
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=Laravel&logo=laravel&logoColor=FF2D20" alt="Laravel" />
 </a>
+
 <a href="#">
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white&color=CC2927" alt="Microsoft SQL Server Badge" />
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=PHP&logo=php&logoColor=777BB4" alt="PHP" />
+</a>
+
+<a href="#">
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=MySQL&logo=mysql&logoColor=4479A1" alt="MySQL" />
+</a>
+
+<a href="#">
+  <img src="https://img.shields.io/badge/social--badge?style=social&label=REST%20API&logo=postman&logoColor=FF6C37" alt="API" />
 </a>
 
 <!-- Development Environments and Tools -->
